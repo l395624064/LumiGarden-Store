@@ -1,7 +1,7 @@
 {
   "signed": {
     "format": "lumigarden-store-v3",
-    "revision": 1797864112426,
+    "revision": 1797872431430,
     "deliveryBase": null,
     "items": [
       {
@@ -146,31 +146,31 @@
         "type": "sites",
         "siteIds": [
           "site-73a07da77595dfbdd4d18f9545a7e644",
-          "site-bbf02e320e2ef1e1dd52561df91d6362",
+          "site-93c7855a2df3e43b12eebb3eecb4162d",
           "site-f6be306a0a0c364d1e27df8666a505ee",
           "site-0807af814c8ae5cfeab6d28ec50c3a62",
-          "site-a62d3a6f932fc15ffd1d3d29ce880a0d"
+          "site-25a878bbc3fe9722335f46b69ac9297b"
         ],
         "siteNames": [
           "抖音",
-          "爱奇艺",
+          "1905电影网",
           "腾讯视频",
           "小红书",
-          "优酷"
+          "网易"
         ],
         "siteCount": 5,
-        "description": "包含 5 个站点的搜索、登录识别与播放适配，可逐站选择。新站点需手动启用。",
-        "version": "1.0.0",
-        "size": 3476,
-        "sha256": "cfafb0248cff8fba2b674f3909617c7d407e7ad85b13ddc7448b52cc82cf9ce6",
-        "updatedAt": "2026-12-21T14:41:48.903Z",
+        "description": "包含抖音、1905电影网、腾讯视频、小红书、网易，可逐站选择导入。新增站点需手动启用。",
+        "version": "1.0.1",
+        "size": 3092,
+        "sha256": "90d9573ec49f9c6f8ef00bcf6009047193953c383f3a342db33946d0efa90435",
         "minAppVersion": "2.0.0-beta.60",
         "published": true,
-        "changelog": "首发独立封面与资源卡片",
-        "cover": "covers/sites/0df3c326943a8636c6410f95cea9e193b527be633ec116365174d750c30179cb.webp",
+        "changelog": "新增1905电影网、网易，移出爱奇艺、优酷。已导入的站点继续保留。",
         "coverType": "icon",
+        "cover": "covers/sites/0df3c326943a8636c6410f95cea9e193b527be633ec116365174d750c30179cb.webp",
         "coverHash": "0df3c326943a8636c6410f95cea9e193b527be633ec116365174d750c30179cb",
-        "coverSize": 63390
+        "coverSize": 63390,
+        "updatedAt": "2026-12-21T17:00:30.993Z"
       },
       {
         "id": "lg-open-shorts",
@@ -857,5 +857,5 @@
       }
     ]
   },
-  "signature": "Rn9qVCRQ3aVtFImQTY8rjopxKRNwe8cx6KLuzLGtLa3Oc6VImhWCbu+W8cuQ++Z9vcW1z+LA9hMTBumpT9fVAA=="
+  "signature": "yCym2iQusUcOjO5D9TZSfnbsU5pBgJJuqcbLjv6inqLapOS2SVsztcy09FdQwdOEbWu8QwfnGUh/b8aE6tJzAQ=="
 }
