@@ -1,1 +1,861 @@
-{"signed":{"format":"lumigarden-store-v2","items":[{"id":"lg-original-rain","name":"雨巷橱窗","packageId":"lumigarden.original.rain","authors":[{"name":"LumiGarden","role":"场景制作"}],"publisher":"official","type":"scenes","model":"rain","description":"在雨巷的六扇橱窗间观影，近看招牌、雨痕和抽签筒。","version":"1.1.0","size":5028369,"sha256":"7991da89ecfca6bdd92fef679507b0ffd013b8d6331bcf692487e165b75f48e2"},{"id":"lg-original-cockpit","name":"重装行进","packageId":"lumigarden.original.cockpit","authors":[{"name":"LumiGarden","role":"场景制作"}],"publisher":"official","type":"scenes","model":"cockpit","description":"在机甲驾驶舱中环顾六块屏幕，使用驾驶台切换互动。","version":"1.1.0","size":2929700,"sha256":"9d5cc89fdb05b584f3e973b454eebcbb1f0a5498814fd3777dacc9ff54285483"},{"id":"lg-original-tower","name":"落日禁区","packageId":"lumigarden.original.tower","authors":[{"name":"LumiGarden","role":"场景制作"}],"publisher":"official","type":"scenes","model":"tower","description":"环绕旧电视塔，寻找暗巷墙上的涂鸦。提供十一块视频屏。","version":"1.1.0","size":1356832,"sha256":"48bb74c3ad552ff439932894482ea89ecf9866a9e25bee1bed79c478f2ba9d7b"},{"id":"lumi-rain","name":"Lumi · 雨幕放映","packageId":"lumigarden.original.lumi-rain","authors":[{"name":"LumiGarden","role":"皮肤设计"}],"publisher":"official","type":"skins","description":"在搜索首页显示 Lumi 雨幕插画，保留原有布局和操作。","version":"1.0.0","size":452638,"sha256":"b97e1a3dad670129c846d079cc39f86f346a64e363dc408456d560fcf8b5d0eb"},{"id":"aurora","name":"极光之夜","packageId":"lumigarden.original.aurora","authors":[{"name":"LumiGarden","role":"皮肤设计"}],"publisher":"official","type":"skins","description":"冷色渐变底图与极光色小窗边框。保留当前布局和所有操作。","version":"1.0.0","size":4050,"sha256":"c09f55cb00553032551d204ba927b0defc3e1b4c7057f6d104b2e48d849da1d5"},{"id":"sites-e41c515bf6bae05cc451560579772761","name":"常用视频站点合集","packageId":"lumigarden.sites.video","authors":[{"name":"LumiGarden","role":"网站适配"}],"publisher":"official","type":"sites","siteIds":["site-73a07da77595dfbdd4d18f9545a7e644","site-bbf02e320e2ef1e1dd52561df91d6362","site-f6be306a0a0c364d1e27df8666a505ee","site-0807af814c8ae5cfeab6d28ec50c3a62","site-a62d3a6f932fc15ffd1d3d29ce880a0d"],"siteNames":["抖音","爱奇艺","腾讯视频","小红书","优酷"],"siteCount":5,"description":"包含 5 个站点的搜索、登录识别与播放适配，可逐站选择。新站点需手动启用。","version":"1.0.0","size":3476,"sha256":"cfafb0248cff8fba2b674f3909617c7d407e7ad85b13ddc7448b52cc82cf9ce6"},{"id":"lg-open-shorts","name":"Blender · 开放短片","packageId":"lumigarden.sample.lg-open-shorts","authors":[{"name":"LumiGarden","role":"示例制作"}],"publisher":"official","type":"playlists","description":"《Big Buck Bunny》和《Elephants Dream》公开播放页，影片由原站提供。© Blender Foundation","version":"1.0.0","size":1857,"sha256":"c2e1c600dd073d8a41c02cc21e80a9a76889b6c9506805cdf5127005616fdf29"},{"id":"chart-live-weekly","name":"一周口碑电影榜","packageId":"lumigarden.chart-live-weekly","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《一周口碑电影榜》动态榜单，共 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1794,"sha256":"8558e5de5b1aaac982c2555612f6512b78da0a048d4a2c494310dd314b262d4b"},{"id":"chart-live-top250","name":"豆瓣电影 Top250","packageId":"lumigarden.chart-live-top250","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《豆瓣电影 Top250》动态榜单，共 250 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1771,"sha256":"2c9b4e61ffd2929c310c0e9b7f85de272e779b2a632dd9c8b325261fb5be8624"},{"id":"chart-live-showing","name":"正在上映","packageId":"lumigarden.chart-live-showing","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《正在上映》动态榜单，数量随原榜更新。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1758,"sha256":"d0a0edece8dd46d3bf2cfa1efb98d5abfb89f5498c50444f60f0e70f677cfa60"},{"id":"chart-live-soon","name":"即将上映","packageId":"lumigarden.chart-live-soon","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《即将上映》动态榜单，数量随原榜更新。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1748,"sha256":"6593fb29e4c1bf0d63fd264ee3f95fede26247fbc48424b14a7272a11be4235c"},{"id":"chart-live-movie","name":"热门电影","packageId":"lumigarden.chart-live-movie","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《热门电影》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1758,"sha256":"dafe24ece21cefe292a4ec48ad9d38c3161ee0890c0f356a17f58a7d97cca3c4"},{"id":"chart-live-tv","name":"最近热门剧集","packageId":"lumigarden.chart-live-tv","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门剧集》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1769,"sha256":"621720a385c069b12666a43da6d198713d472713bc95800822e2ddb2fbf11ac1"},{"id":"chart-live-show","name":"最近热门综艺","packageId":"lumigarden.chart-live-show","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门综艺》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1779,"sha256":"7c2cbddbd7f4bcb6ffd347aa0ee75289e358b8bb716aa8ed1e147c6d5dd103c9"},{"id":"chart-live-latest","name":"最新电影","packageId":"lumigarden.chart-live-latest","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最新电影》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1755,"sha256":"eb69207dbbfc59309b4b9985a40f68bdf806f91877ece770cc1eb857599571dd"},{"id":"chart-live-high","name":"豆瓣高分","packageId":"lumigarden.chart-live-high","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《豆瓣高分》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1747,"sha256":"4b0f4c6e2c0222e321bdabe64e2dd88c14c51e06e69aef7f434706e0e2f791b4"},{"id":"chart-live-hidden","name":"冷门佳片","packageId":"lumigarden.chart-live-hidden","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《冷门佳片》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1759,"sha256":"30b5ab5aa25d2273bd2275f60ae42c340ce0b1c71dd81790f61ff992e87091ec"},{"id":"chart-live-movie-chinese","name":"热门电影 · 华语","packageId":"lumigarden.chart-live-movie-chinese","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《热门电影 · 华语》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1815,"sha256":"8e9c3458f8a74b64df66810ab65485a88d947a1bcdf86be6474342ec7e5b1f6f"},{"id":"chart-live-movie-western","name":"热门电影 · 欧美","packageId":"lumigarden.chart-live-movie-western","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《热门电影 · 欧美》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1818,"sha256":"907d942c63152c92b0758443c46c28af6ece5de0cdf33e7e95d27f6ac9a5f1b0"},{"id":"chart-live-movie-korean","name":"热门电影 · 韩国","packageId":"lumigarden.chart-live-movie-korean","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《热门电影 · 韩国》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1815,"sha256":"cc0f072ee81be3ed8374d239f99588dbfcfcee3cfcb493cabda1fe0bc7cb50c5"},{"id":"chart-live-movie-japanese","name":"热门电影 · 日本","packageId":"lumigarden.chart-live-movie-japanese","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《热门电影 · 日本》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1819,"sha256":"0aed299ce1a14cef111776307c86d840d2de72d3b8602336c0bbe8c7d19a91fc"},{"id":"chart-live-tv-domestic","name":"最近热门剧集 · 国产剧","packageId":"lumigarden.chart-live-tv-domestic","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门剧集 · 国产剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1853,"sha256":"23842e8382c053d8bd6dbf4892d37b12805d6fdeccac3df469c8d9273a080358"},{"id":"chart-live-tv-american","name":"最近热门剧集 · 欧美剧","packageId":"lumigarden.chart-live-tv-american","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门剧集 · 欧美剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1849,"sha256":"69370f83814152143b3e3357e886447c5019144031b80f4e2b7af5ff2ef5b951"},{"id":"chart-live-tv-japanese","name":"最近热门剧集 · 日剧","packageId":"lumigarden.chart-live-tv-japanese","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门剧集 · 日剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1841,"sha256":"ac41259e152ceea029a23337c09066682d5cd8dfaea090751ab1f34bcaff7e82"},{"id":"chart-live-tv-korean","name":"最近热门剧集 · 韩剧","packageId":"lumigarden.chart-live-tv-korean","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门剧集 · 韩剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1831,"sha256":"8a8089e918bc329d85002a7953d1bbb24117221ce5a96fe4b782fc69c9246342"},{"id":"chart-live-tv-animation","name":"最近热门剧集 · 动画","packageId":"lumigarden.chart-live-tv-animation","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门剧集 · 动画》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1838,"sha256":"20c09ef3207c931507048239079141ae27062b2c2bcbb4cfc88e2e8cf22c88a8"},{"id":"chart-live-tv-documentary","name":"最近热门剧集 · 纪录片","packageId":"lumigarden.chart-live-tv-documentary","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门剧集 · 纪录片》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1864,"sha256":"e183e08c0e0ffbe79a325eb5c3b9d463ee6f713689fff7aff42f131d634c82aa"},{"id":"chart-live-show-domestic","name":"最近热门综艺 · 国内","packageId":"lumigarden.chart-live-show-domestic","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门综艺 · 国内》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1850,"sha256":"3be2e0334d8223cb0c7d8660ac6762e588bd76f06e21a37c392cc26b34a8112f"},{"id":"chart-live-show-foreign","name":"最近热门综艺 · 国外","packageId":"lumigarden.chart-live-show-foreign","authors":[{"name":"LumiGarden","role":"动态榜单配置"}],"publisher":"official","type":"charts","description":"《最近热门综艺 · 国外》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。","version":"1.0.0","size":1846,"sha256":"0bcd8f56e525385ae085e81313bac38f4a0213122370015ad47782b3e4fed537"},{"type":"skills","id":"lumigarden-pack","name":"统一打包 Skill","version":"2.0.0","description":"让你的 AI 共创，无需编程。五类创作共用。检查资产、作者署名和使用说明，生成四个规范文件，打包并回读验证。","sha256":"9ade5b374080e8043c46d4378917ce0a7befd33f0c59a7a3927f390d98cbf994","size":45337,"publisher":"official"},{"type":"skills","id":"lumigarden-scene","name":"沉浸式场景","version":"2.0.0","description":"让你的 AI 共创，无需编程。AI 自行建模或绑定 Tripo 生成模型，可选 Mixamo 动作。Tripo 生成可能消耗积分。","sha256":"8bf420529e5ce526ee5c1e28b64b7cf12800a682259ca3675691084b16b7f90a","size":70697,"publisher":"official"},{"type":"skills","id":"lumigarden-skin","name":"皮肤","version":"2.0.0","description":"让你的 AI 共创，无需编程。为各页面制作背景、配色和边框，校验图片格式及尺寸，保留原有布局和操作。","sha256":"7c36c26774d21a5578421af57c9675d413cf95a2c529388b2bc6c57b7d5ec315","size":50433,"publisher":"official"},{"type":"skills","id":"lumigarden-sites","name":"网站库","version":"2.0.0","description":"让你的 AI 共创，无需编程。将网站入口、检索模板和页面选择器整理成可复用的采集方案，不携带登录信息。","sha256":"1f0f12f94e7326939df52cc933d901822a6430aea5892593d2b1248e9e2631f2","size":50482,"publisher":"official"},{"type":"skills","id":"lumigarden-playlist","name":"片单库","version":"2.0.0","description":"让你的 AI 共创，无需编程。从作者页、作品链接或浏览器采集组整理跨站片单。只收录公开链接和展示信息。","sha256":"44c5e957d6d2fca278317835931d58c7db6335b80a3d6c95db309bf3294eff03","size":59552,"publisher":"official"},{"type":"skills","id":"lumigarden-charts","name":"豆瓣热榜卡包","version":"2.0.0","description":"让你的 AI 共创，无需编程。按顺序整理影片编号、片名和榜单资料，检查重复项、图片引用和卡包容量。","sha256":"b6247e9fad3e0a8042a60f0398b336794c3ab4c69800e9e723d3b99cc770e44e","size":50285,"publisher":"official"}]},"signature":"2MyYtou6IQWpZu6OTmC19lFGzvy0SUuS5h6iPH0tKhvd8VwhaeEJDizdgnMOuvU0jdjZvOC7plNVmJBaL1piCw=="}
+{
+  "signed": {
+    "format": "lumigarden-store-v3",
+    "revision": 1797864112426,
+    "deliveryBase": null,
+    "items": [
+      {
+        "id": "lg-original-rain",
+        "name": "雨巷橱窗",
+        "packageId": "lumigarden.original.rain",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "场景制作"
+          }
+        ],
+        "publisher": "official",
+        "type": "scenes",
+        "model": "rain",
+        "description": "在雨巷的六扇橱窗间观影，近看招牌、雨痕和抽签筒。",
+        "version": "1.1.0",
+        "size": 5028369,
+        "sha256": "7991da89ecfca6bdd92fef679507b0ffd013b8d6331bcf692487e165b75f48e2",
+        "updatedAt": "2026-12-21T14:41:48.702Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/scenes/f2f644b5fcb271b7240babea9230f906983465744c4cd18342cd65b858ff57ed.webp",
+        "coverType": "photo",
+        "coverHash": "f2f644b5fcb271b7240babea9230f906983465744c4cd18342cd65b858ff57ed",
+        "coverSize": 65184
+      },
+      {
+        "id": "lg-original-cockpit",
+        "name": "重装行进",
+        "packageId": "lumigarden.original.cockpit",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "场景制作"
+          }
+        ],
+        "publisher": "official",
+        "type": "scenes",
+        "model": "cockpit",
+        "description": "在机甲驾驶舱中环顾六块屏幕，使用驾驶台切换互动。",
+        "version": "1.1.0",
+        "size": 2929700,
+        "sha256": "9d5cc89fdb05b584f3e973b454eebcbb1f0a5498814fd3777dacc9ff54285483",
+        "updatedAt": "2026-12-21T14:41:48.816Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/scenes/b23d7a8ff415bf08bc0270365d6ad92d8f664f82dd1f2678e705c3866f4ac62a.webp",
+        "coverType": "photo",
+        "coverHash": "b23d7a8ff415bf08bc0270365d6ad92d8f664f82dd1f2678e705c3866f4ac62a",
+        "coverSize": 66018
+      },
+      {
+        "id": "lg-original-tower",
+        "name": "落日禁区",
+        "packageId": "lumigarden.original.tower",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "场景制作"
+          }
+        ],
+        "publisher": "official",
+        "type": "scenes",
+        "model": "tower",
+        "description": "环绕旧电视塔，寻找暗巷墙上的涂鸦。提供十一块视频屏。",
+        "version": "1.1.0",
+        "size": 1356832,
+        "sha256": "48bb74c3ad552ff439932894482ea89ecf9866a9e25bee1bed79c478f2ba9d7b",
+        "updatedAt": "2026-12-21T14:41:48.869Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/scenes/04658ea9b9628febcf9ede18c99b91f9aaa2689de777c4f38127a3a9b52db280.webp",
+        "coverType": "photo",
+        "coverHash": "04658ea9b9628febcf9ede18c99b91f9aaa2689de777c4f38127a3a9b52db280",
+        "coverSize": 57538
+      },
+      {
+        "id": "lumi-rain",
+        "name": "Lumi · 雨幕放映",
+        "packageId": "lumigarden.original.lumi-rain",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "皮肤设计"
+          }
+        ],
+        "publisher": "official",
+        "type": "skins",
+        "description": "在搜索首页显示 Lumi 雨幕插画，保留原有布局和操作。",
+        "version": "1.0.0",
+        "size": 452638,
+        "sha256": "b97e1a3dad670129c846d079cc39f86f346a64e363dc408456d560fcf8b5d0eb",
+        "updatedAt": "2026-12-21T14:41:48.892Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skins/eaf27cb42a2bb91258a4704a67d4c968c0b94a01f1efb32ff1e542d899b8bc28.webp",
+        "coverType": "photo",
+        "coverHash": "eaf27cb42a2bb91258a4704a67d4c968c0b94a01f1efb32ff1e542d899b8bc28",
+        "coverSize": 55662
+      },
+      {
+        "id": "aurora",
+        "name": "极光之夜",
+        "packageId": "lumigarden.original.aurora",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "皮肤设计"
+          }
+        ],
+        "publisher": "official",
+        "type": "skins",
+        "description": "冷色渐变底图与极光色小窗边框。保留当前布局和所有操作。",
+        "version": "1.0.0",
+        "size": 4050,
+        "sha256": "c09f55cb00553032551d204ba927b0defc3e1b4c7057f6d104b2e48d849da1d5",
+        "updatedAt": "2026-12-21T14:41:48.896Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skins/6a3e32cbf9137c6768d048be3a1d3bca777d9a1944754ded314822531ee6b3f4.webp",
+        "coverType": "photo",
+        "coverHash": "6a3e32cbf9137c6768d048be3a1d3bca777d9a1944754ded314822531ee6b3f4",
+        "coverSize": 13206
+      },
+      {
+        "id": "sites-e41c515bf6bae05cc451560579772761",
+        "name": "常用视频站点合集",
+        "packageId": "lumigarden.sites.video",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "网站适配"
+          }
+        ],
+        "publisher": "official",
+        "type": "sites",
+        "siteIds": [
+          "site-73a07da77595dfbdd4d18f9545a7e644",
+          "site-bbf02e320e2ef1e1dd52561df91d6362",
+          "site-f6be306a0a0c364d1e27df8666a505ee",
+          "site-0807af814c8ae5cfeab6d28ec50c3a62",
+          "site-a62d3a6f932fc15ffd1d3d29ce880a0d"
+        ],
+        "siteNames": [
+          "抖音",
+          "爱奇艺",
+          "腾讯视频",
+          "小红书",
+          "优酷"
+        ],
+        "siteCount": 5,
+        "description": "包含 5 个站点的搜索、登录识别与播放适配，可逐站选择。新站点需手动启用。",
+        "version": "1.0.0",
+        "size": 3476,
+        "sha256": "cfafb0248cff8fba2b674f3909617c7d407e7ad85b13ddc7448b52cc82cf9ce6",
+        "updatedAt": "2026-12-21T14:41:48.903Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/sites/0df3c326943a8636c6410f95cea9e193b527be633ec116365174d750c30179cb.webp",
+        "coverType": "icon",
+        "coverHash": "0df3c326943a8636c6410f95cea9e193b527be633ec116365174d750c30179cb",
+        "coverSize": 63390
+      },
+      {
+        "id": "lg-open-shorts",
+        "name": "Blender · 开放短片",
+        "packageId": "lumigarden.sample.lg-open-shorts",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "示例制作"
+          }
+        ],
+        "publisher": "official",
+        "type": "playlists",
+        "description": "《Big Buck Bunny》和《Elephants Dream》公开播放页，影片由原站提供。© Blender Foundation",
+        "version": "1.0.0",
+        "size": 1857,
+        "sha256": "c2e1c600dd073d8a41c02cc21e80a9a76889b6c9506805cdf5127005616fdf29",
+        "updatedAt": "2026-12-21T14:41:48.908Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/playlists/4c447c2d5cf6cbfc40f173cee5a21d79a33af2aaac21bfb6ed94ae25b13306c2.webp",
+        "coverType": "icon",
+        "coverHash": "4c447c2d5cf6cbfc40f173cee5a21d79a33af2aaac21bfb6ed94ae25b13306c2",
+        "coverSize": 65326
+      },
+      {
+        "id": "chart-live-weekly",
+        "name": "一周口碑电影榜",
+        "packageId": "lumigarden.chart-live-weekly",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《一周口碑电影榜》动态榜单，共 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1794,
+        "sha256": "8558e5de5b1aaac982c2555612f6512b78da0a048d4a2c494310dd314b262d4b",
+        "updatedAt": "2026-12-21T14:41:48.911Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/2fe9f5f6b197740f0fdeef8f653ce3c35647e44e1dbf3a2eb9a0211008aee221.webp",
+        "coverType": "chart",
+        "coverHash": "2fe9f5f6b197740f0fdeef8f653ce3c35647e44e1dbf3a2eb9a0211008aee221",
+        "coverSize": 46380
+      },
+      {
+        "id": "chart-live-top250",
+        "name": "豆瓣电影 Top250",
+        "packageId": "lumigarden.chart-live-top250",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《豆瓣电影 Top250》动态榜单，共 250 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1771,
+        "sha256": "2c9b4e61ffd2929c310c0e9b7f85de272e779b2a632dd9c8b325261fb5be8624",
+        "updatedAt": "2026-12-21T14:41:48.915Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/53760e3e45db96abdf139880339511e2db4d6c5c3c9defce874d2acec2b7189b.webp",
+        "coverType": "chart",
+        "coverHash": "53760e3e45db96abdf139880339511e2db4d6c5c3c9defce874d2acec2b7189b",
+        "coverSize": 45732
+      },
+      {
+        "id": "chart-live-showing",
+        "name": "正在上映",
+        "packageId": "lumigarden.chart-live-showing",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《正在上映》动态榜单，数量随原榜更新。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1758,
+        "sha256": "d0a0edece8dd46d3bf2cfa1efb98d5abfb89f5498c50444f60f0e70f677cfa60",
+        "updatedAt": "2026-12-21T14:41:48.918Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/a2814b52339e98b7bcdbec57320b740067f0ec9221e3085167daca6e00e65228.webp",
+        "coverType": "chart",
+        "coverHash": "a2814b52339e98b7bcdbec57320b740067f0ec9221e3085167daca6e00e65228",
+        "coverSize": 40958
+      },
+      {
+        "id": "chart-live-soon",
+        "name": "即将上映",
+        "packageId": "lumigarden.chart-live-soon",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《即将上映》动态榜单，数量随原榜更新。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1748,
+        "sha256": "6593fb29e4c1bf0d63fd264ee3f95fede26247fbc48424b14a7272a11be4235c",
+        "updatedAt": "2026-12-21T14:41:48.921Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/a916a23194d0bfe975ba9c353023a2e67f3729714c89f435030c5ce00573b180.webp",
+        "coverType": "chart",
+        "coverHash": "a916a23194d0bfe975ba9c353023a2e67f3729714c89f435030c5ce00573b180",
+        "coverSize": 41090
+      },
+      {
+        "id": "chart-live-movie",
+        "name": "热门电影",
+        "packageId": "lumigarden.chart-live-movie",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《热门电影》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1758,
+        "sha256": "dafe24ece21cefe292a4ec48ad9d38c3161ee0890c0f356a17f58a7d97cca3c4",
+        "updatedAt": "2026-12-21T14:41:48.925Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/c8b5786e4c3e549b0a73d378ed4d3125457e57f5ef9e068efe9e2ed1af0de0e6.webp",
+        "coverType": "chart",
+        "coverHash": "c8b5786e4c3e549b0a73d378ed4d3125457e57f5ef9e068efe9e2ed1af0de0e6",
+        "coverSize": 42584
+      },
+      {
+        "id": "chart-live-tv",
+        "name": "最近热门剧集",
+        "packageId": "lumigarden.chart-live-tv",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门剧集》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1769,
+        "sha256": "621720a385c069b12666a43da6d198713d472713bc95800822e2ddb2fbf11ac1",
+        "updatedAt": "2026-12-21T14:41:48.927Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/c1b9b715fa1c0483fa61c6b0bd9cc83b3d29785a101673399e7377e105a4befa.webp",
+        "coverType": "chart",
+        "coverHash": "c1b9b715fa1c0483fa61c6b0bd9cc83b3d29785a101673399e7377e105a4befa",
+        "coverSize": 41408
+      },
+      {
+        "id": "chart-live-show",
+        "name": "最近热门综艺",
+        "packageId": "lumigarden.chart-live-show",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门综艺》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1779,
+        "sha256": "7c2cbddbd7f4bcb6ffd347aa0ee75289e358b8bb716aa8ed1e147c6d5dd103c9",
+        "updatedAt": "2026-12-21T14:41:48.930Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/595845a90d6757b29d5b0a668cba04982780ace05ab518751f7906465cee9f03.webp",
+        "coverType": "chart",
+        "coverHash": "595845a90d6757b29d5b0a668cba04982780ace05ab518751f7906465cee9f03",
+        "coverSize": 45648
+      },
+      {
+        "id": "chart-live-latest",
+        "name": "最新电影",
+        "packageId": "lumigarden.chart-live-latest",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最新电影》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1755,
+        "sha256": "eb69207dbbfc59309b4b9985a40f68bdf806f91877ece770cc1eb857599571dd",
+        "updatedAt": "2026-12-21T14:41:48.932Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/ebb85af07e0116461be263da239ac15a5d8dba502fc7ff6f847a530e1e68e52f.webp",
+        "coverType": "chart",
+        "coverHash": "ebb85af07e0116461be263da239ac15a5d8dba502fc7ff6f847a530e1e68e52f",
+        "coverSize": 44098
+      },
+      {
+        "id": "chart-live-high",
+        "name": "豆瓣高分",
+        "packageId": "lumigarden.chart-live-high",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《豆瓣高分》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1747,
+        "sha256": "4b0f4c6e2c0222e321bdabe64e2dd88c14c51e06e69aef7f434706e0e2f791b4",
+        "updatedAt": "2026-12-21T14:41:48.934Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/b1adcb83393be2af937ae2b1ac4bc44316f4dea3fe99bf96d7a14ff8e5d4043c.webp",
+        "coverType": "chart",
+        "coverHash": "b1adcb83393be2af937ae2b1ac4bc44316f4dea3fe99bf96d7a14ff8e5d4043c",
+        "coverSize": 43190
+      },
+      {
+        "id": "chart-live-hidden",
+        "name": "冷门佳片",
+        "packageId": "lumigarden.chart-live-hidden",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《冷门佳片》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1759,
+        "sha256": "30b5ab5aa25d2273bd2275f60ae42c340ce0b1c71dd81790f61ff992e87091ec",
+        "updatedAt": "2026-12-21T14:41:48.936Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/f35e920f48ab157a179e69537e7e61144691c15f12d69d6886e84493d996f32d.webp",
+        "coverType": "chart",
+        "coverHash": "f35e920f48ab157a179e69537e7e61144691c15f12d69d6886e84493d996f32d",
+        "coverSize": 45042
+      },
+      {
+        "id": "chart-live-movie-chinese",
+        "name": "热门电影 · 华语",
+        "packageId": "lumigarden.chart-live-movie-chinese",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《热门电影 · 华语》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1815,
+        "sha256": "8e9c3458f8a74b64df66810ab65485a88d947a1bcdf86be6474342ec7e5b1f6f",
+        "updatedAt": "2026-12-21T14:41:48.938Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/1f5dbc44ce1d3e5aab8e0769cbbe4bd71f6de9ff67affb5ac9ea85af8b4e450f.webp",
+        "coverType": "chart",
+        "coverHash": "1f5dbc44ce1d3e5aab8e0769cbbe4bd71f6de9ff67affb5ac9ea85af8b4e450f",
+        "coverSize": 42464
+      },
+      {
+        "id": "chart-live-movie-western",
+        "name": "热门电影 · 欧美",
+        "packageId": "lumigarden.chart-live-movie-western",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《热门电影 · 欧美》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1818,
+        "sha256": "907d942c63152c92b0758443c46c28af6ece5de0cdf33e7e95d27f6ac9a5f1b0",
+        "updatedAt": "2026-12-21T14:41:48.941Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/b7a1921ba59dcd498eb635c1dae25dd9eb92cc7fdf3259c7b4bf1c2fbd8a8117.webp",
+        "coverType": "chart",
+        "coverHash": "b7a1921ba59dcd498eb635c1dae25dd9eb92cc7fdf3259c7b4bf1c2fbd8a8117",
+        "coverSize": 45292
+      },
+      {
+        "id": "chart-live-movie-korean",
+        "name": "热门电影 · 韩国",
+        "packageId": "lumigarden.chart-live-movie-korean",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《热门电影 · 韩国》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1815,
+        "sha256": "cc0f072ee81be3ed8374d239f99588dbfcfcee3cfcb493cabda1fe0bc7cb50c5",
+        "updatedAt": "2026-12-21T14:41:48.943Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/e715f701c0d78b3bfe3a6645456db1a5bf237093b3506aa84d7f24b46b817dde.webp",
+        "coverType": "chart",
+        "coverHash": "e715f701c0d78b3bfe3a6645456db1a5bf237093b3506aa84d7f24b46b817dde",
+        "coverSize": 43966
+      },
+      {
+        "id": "chart-live-movie-japanese",
+        "name": "热门电影 · 日本",
+        "packageId": "lumigarden.chart-live-movie-japanese",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《热门电影 · 日本》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1819,
+        "sha256": "0aed299ce1a14cef111776307c86d840d2de72d3b8602336c0bbe8c7d19a91fc",
+        "updatedAt": "2026-12-21T14:41:48.945Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/3c4213337c7562373171405ef869700cf0a28b6bc9a15249160bc0610235cfbd.webp",
+        "coverType": "chart",
+        "coverHash": "3c4213337c7562373171405ef869700cf0a28b6bc9a15249160bc0610235cfbd",
+        "coverSize": 47784
+      },
+      {
+        "id": "chart-live-tv-domestic",
+        "name": "最近热门剧集 · 国产剧",
+        "packageId": "lumigarden.chart-live-tv-domestic",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门剧集 · 国产剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1853,
+        "sha256": "23842e8382c053d8bd6dbf4892d37b12805d6fdeccac3df469c8d9273a080358",
+        "updatedAt": "2026-12-21T14:41:48.948Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/60ab6cfd501f4bfec2a9e886305b532d3472cd043e26a36da4f22dd6af6363f5.webp",
+        "coverType": "chart",
+        "coverHash": "60ab6cfd501f4bfec2a9e886305b532d3472cd043e26a36da4f22dd6af6363f5",
+        "coverSize": 44070
+      },
+      {
+        "id": "chart-live-tv-american",
+        "name": "最近热门剧集 · 欧美剧",
+        "packageId": "lumigarden.chart-live-tv-american",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门剧集 · 欧美剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1849,
+        "sha256": "69370f83814152143b3e3357e886447c5019144031b80f4e2b7af5ff2ef5b951",
+        "updatedAt": "2026-12-21T14:41:48.950Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/ceec9f138dea936fe9fbc583fca59af721430c59dfeef81f36fb3f5ad2e52b99.webp",
+        "coverType": "chart",
+        "coverHash": "ceec9f138dea936fe9fbc583fca59af721430c59dfeef81f36fb3f5ad2e52b99",
+        "coverSize": 47536
+      },
+      {
+        "id": "chart-live-tv-japanese",
+        "name": "最近热门剧集 · 日剧",
+        "packageId": "lumigarden.chart-live-tv-japanese",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门剧集 · 日剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1841,
+        "sha256": "ac41259e152ceea029a23337c09066682d5cd8dfaea090751ab1f34bcaff7e82",
+        "updatedAt": "2026-12-21T14:41:48.953Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/1e9b049f1f19b9a0fa73b3b085283b77ec2a9ccb720ffaf98c9da7b5edfeb243.webp",
+        "coverType": "chart",
+        "coverHash": "1e9b049f1f19b9a0fa73b3b085283b77ec2a9ccb720ffaf98c9da7b5edfeb243",
+        "coverSize": 42494
+      },
+      {
+        "id": "chart-live-tv-korean",
+        "name": "最近热门剧集 · 韩剧",
+        "packageId": "lumigarden.chart-live-tv-korean",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门剧集 · 韩剧》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1831,
+        "sha256": "8a8089e918bc329d85002a7953d1bbb24117221ce5a96fe4b782fc69c9246342",
+        "updatedAt": "2026-12-21T14:41:48.955Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/0a99b0b0d2e5231b48fe0136678822741e6dbc6911d35ebe41a8e91fdf781cf3.webp",
+        "coverType": "chart",
+        "coverHash": "0a99b0b0d2e5231b48fe0136678822741e6dbc6911d35ebe41a8e91fdf781cf3",
+        "coverSize": 45638
+      },
+      {
+        "id": "chart-live-tv-animation",
+        "name": "最近热门剧集 · 动画",
+        "packageId": "lumigarden.chart-live-tv-animation",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门剧集 · 动画》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1838,
+        "sha256": "20c09ef3207c931507048239079141ae27062b2c2bcbb4cfc88e2e8cf22c88a8",
+        "updatedAt": "2026-12-21T14:41:48.958Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/a83d653046bb6fe67ddad956f8ba9379f44184d6508cc6f80d8a75dbd9c36c59.webp",
+        "coverType": "chart",
+        "coverHash": "a83d653046bb6fe67ddad956f8ba9379f44184d6508cc6f80d8a75dbd9c36c59",
+        "coverSize": 48716
+      },
+      {
+        "id": "chart-live-tv-documentary",
+        "name": "最近热门剧集 · 纪录片",
+        "packageId": "lumigarden.chart-live-tv-documentary",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门剧集 · 纪录片》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1864,
+        "sha256": "e183e08c0e0ffbe79a325eb5c3b9d463ee6f713689fff7aff42f131d634c82aa",
+        "updatedAt": "2026-12-21T14:41:48.961Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/76f67c97912444afd5a2cd23908f663bb56322496fa6215fafba384ec27d3a2c.webp",
+        "coverType": "chart",
+        "coverHash": "76f67c97912444afd5a2cd23908f663bb56322496fa6215fafba384ec27d3a2c",
+        "coverSize": 48870
+      },
+      {
+        "id": "chart-live-show-domestic",
+        "name": "最近热门综艺 · 国内",
+        "packageId": "lumigarden.chart-live-show-domestic",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门综艺 · 国内》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1850,
+        "sha256": "3be2e0334d8223cb0c7d8660ac6762e588bd76f06e21a37c392cc26b34a8112f",
+        "updatedAt": "2026-12-21T14:41:48.964Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/3869673f14711b5886ebdbdd84ec32a9625dac69c31ae913901c36ac0bc00cfc.webp",
+        "coverType": "chart",
+        "coverHash": "3869673f14711b5886ebdbdd84ec32a9625dac69c31ae913901c36ac0bc00cfc",
+        "coverSize": 47576
+      },
+      {
+        "id": "chart-live-show-foreign",
+        "name": "最近热门综艺 · 国外",
+        "packageId": "lumigarden.chart-live-show-foreign",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "动态榜单配置"
+          }
+        ],
+        "publisher": "official",
+        "type": "charts",
+        "description": "《最近热门综艺 · 国外》动态榜单，精选前 10 部。打开时读取最新排名，支持手动刷新。",
+        "version": "1.0.0",
+        "size": 1846,
+        "sha256": "0bcd8f56e525385ae085e81313bac38f4a0213122370015ad47782b3e4fed537",
+        "updatedAt": "2026-12-21T14:41:48.967Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/charts/cb07b14cf055d288b21f9e6e590e4e0c79e79df99528e33ef122e0064c025fd9.webp",
+        "coverType": "chart",
+        "coverHash": "cb07b14cf055d288b21f9e6e590e4e0c79e79df99528e33ef122e0064c025fd9",
+        "coverSize": 47516
+      },
+      {
+        "type": "skills",
+        "id": "lumigarden-pack",
+        "name": "统一打包 Skill",
+        "version": "2.0.0",
+        "description": "让你的 AI 共创，无需编程。五类创作共用。检查资产、作者署名和使用说明，生成四个规范文件，打包并回读验证。",
+        "sha256": "9ade5b374080e8043c46d4378917ce0a7befd33f0c59a7a3927f390d98cbf994",
+        "size": 45337,
+        "publisher": "official",
+        "updatedAt": "2026-12-21T14:41:48.972Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skills/c799dac15ac3b6e1122b68e161a705375df2fbf84f97ccc67edcf2ad43026201.webp",
+        "coverType": "icon",
+        "coverHash": "c799dac15ac3b6e1122b68e161a705375df2fbf84f97ccc67edcf2ad43026201",
+        "coverSize": 71336
+      },
+      {
+        "type": "skills",
+        "id": "lumigarden-scene",
+        "name": "沉浸式场景",
+        "version": "2.0.0",
+        "description": "让你的 AI 共创，无需编程。AI 自行建模或绑定 Tripo 生成模型，可选 Mixamo 动作。Tripo 生成可能消耗积分。",
+        "sha256": "8bf420529e5ce526ee5c1e28b64b7cf12800a682259ca3675691084b16b7f90a",
+        "size": 70697,
+        "publisher": "official",
+        "updatedAt": "2026-12-21T14:41:48.976Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skills/1282358f85e374929e79452b8187c70c26391ea08e8b7bd9da6684ab325185eb.webp",
+        "coverType": "icon",
+        "coverHash": "1282358f85e374929e79452b8187c70c26391ea08e8b7bd9da6684ab325185eb",
+        "coverSize": 72932
+      },
+      {
+        "type": "skills",
+        "id": "lumigarden-skin",
+        "name": "皮肤",
+        "version": "2.0.0",
+        "description": "让你的 AI 共创，无需编程。为各页面制作背景、配色和边框，校验图片格式及尺寸，保留原有布局和操作。",
+        "sha256": "7c36c26774d21a5578421af57c9675d413cf95a2c529388b2bc6c57b7d5ec315",
+        "size": 50433,
+        "publisher": "official",
+        "updatedAt": "2026-12-21T14:41:48.982Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skills/638c8f3e0b113630178b8c340d8c54030d054ab812832b6617520965aecfd5b0.webp",
+        "coverType": "icon",
+        "coverHash": "638c8f3e0b113630178b8c340d8c54030d054ab812832b6617520965aecfd5b0",
+        "coverSize": 71230
+      },
+      {
+        "type": "skills",
+        "id": "lumigarden-sites",
+        "name": "网站库",
+        "version": "2.0.0",
+        "description": "让你的 AI 共创，无需编程。将网站入口、检索模板和页面选择器整理成可复用的采集方案，不携带登录信息。",
+        "sha256": "1f0f12f94e7326939df52cc933d901822a6430aea5892593d2b1248e9e2631f2",
+        "size": 50482,
+        "publisher": "official",
+        "updatedAt": "2026-12-21T14:41:48.986Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skills/ca672528411f9cf85d6a5741d92771d87e20e9a97813096c09aef9bc9019dc1d.webp",
+        "coverType": "icon",
+        "coverHash": "ca672528411f9cf85d6a5741d92771d87e20e9a97813096c09aef9bc9019dc1d",
+        "coverSize": 69218
+      },
+      {
+        "type": "skills",
+        "id": "lumigarden-playlist",
+        "name": "片单库",
+        "version": "2.0.0",
+        "description": "让你的 AI 共创，无需编程。从作者页、作品链接或浏览器采集组整理跨站片单。只收录公开链接和展示信息。",
+        "sha256": "44c5e957d6d2fca278317835931d58c7db6335b80a3d6c95db309bf3294eff03",
+        "size": 59552,
+        "publisher": "official",
+        "updatedAt": "2026-12-21T14:41:48.990Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skills/97763e30bc8aa95f41371837dee53e3efe43a0429e29f7143ce82d4f0aab7683.webp",
+        "coverType": "icon",
+        "coverHash": "97763e30bc8aa95f41371837dee53e3efe43a0429e29f7143ce82d4f0aab7683",
+        "coverSize": 66194
+      },
+      {
+        "type": "skills",
+        "id": "lumigarden-charts",
+        "name": "豆瓣热榜卡包",
+        "version": "2.0.0",
+        "description": "让你的 AI 共创，无需编程。按顺序整理影片编号、片名和榜单资料，检查重复项、图片引用和卡包容量。",
+        "sha256": "b6247e9fad3e0a8042a60f0398b336794c3ab4c69800e9e723d3b99cc770e44e",
+        "size": 50285,
+        "publisher": "official",
+        "updatedAt": "2026-12-21T14:41:48.994Z",
+        "minAppVersion": "2.0.0-beta.60",
+        "published": true,
+        "changelog": "首发独立封面与资源卡片",
+        "cover": "covers/skills/89d50f21fbfa635a7e6e39ace71ec0f25564dfd4d24bf97ab6e8656edc4f3461.webp",
+        "coverType": "icon",
+        "coverHash": "89d50f21fbfa635a7e6e39ace71ec0f25564dfd4d24bf97ab6e8656edc4f3461",
+        "coverSize": 77812
+      }
+    ]
+  },
+  "signature": "Rn9qVCRQ3aVtFImQTY8rjopxKRNwe8cx6KLuzLGtLa3Oc6VImhWCbu+W8cuQ++Z9vcW1z+LA9hMTBumpT9fVAA=="
+}
