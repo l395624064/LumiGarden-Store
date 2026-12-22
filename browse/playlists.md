@@ -1,6 +1,6 @@
 # 片单库 · LumiGarden 免费商城
 
-<p align="center"><a href="../README.md">商城首页</a>　·　<a href="scenes.md">沉浸式场景</a>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<strong>〔片单库〕</strong>　·　<a href="charts.md">豆瓣热榜</a>　·　<a href="skills.md">创作 Skill</a></p>
+<p align="center"><a href="../README.md">商城首页</a>　·　<a href="scenes.md">沉浸式场景</a>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<strong>〔片单库〕</strong>　·　<a href="charts.md">豆瓣热榜</a>　·　<a href="skills.md">创作 Skill</a>　·　<a href="apis.md">API 包</a></p>
 
 导入后，在「片单库」选择片单。影片由原站提供。
 

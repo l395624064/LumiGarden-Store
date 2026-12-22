@@ -1,6 +1,6 @@
 # 豆瓣热榜 · LumiGarden 免费商城
 
-<p align="center"><a href="../README.md">商城首页</a>　·　<a href="scenes.md">沉浸式场景</a>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<a href="playlists.md">片单库</a>　·　<strong>〔豆瓣热榜〕</strong>　·　<a href="skills.md">创作 Skill</a></p>
+<p align="center"><a href="../README.md">商城首页</a>　·　<a href="scenes.md">沉浸式场景</a>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<a href="playlists.md">片单库</a>　·　<strong>〔豆瓣热榜〕</strong>　·　<a href="skills.md">创作 Skill</a>　·　<a href="apis.md">API 包</a></p>
 
 导入后，在「豆瓣热榜」打开卡包。封面仅供预览，排名以打开时为准。
 

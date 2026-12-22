@@ -1,6 +1,6 @@
 # 沉浸式场景 · LumiGarden 免费商城
 
-<p align="center"><a href="../README.md">商城首页</a>　·　<strong>〔沉浸式场景〕</strong>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<a href="playlists.md">片单库</a>　·　<a href="charts.md">豆瓣热榜</a>　·　<a href="skills.md">创作 Skill</a></p>
+<p align="center"><a href="../README.md">商城首页</a>　·　<strong>〔沉浸式场景〕</strong>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<a href="playlists.md">片单库</a>　·　<a href="charts.md">豆瓣热榜</a>　·　<a href="skills.md">创作 Skill</a>　·　<a href="apis.md">API 包</a></p>
 
 安装后，在「沉浸式观影」中选择场景。
 

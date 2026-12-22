@@ -1,6 +1,6 @@
 # 创作 Skill · LumiGarden 免费商城
 
-<p align="center"><a href="../README.md">商城首页</a>　·　<a href="scenes.md">沉浸式场景</a>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<a href="playlists.md">片单库</a>　·　<a href="charts.md">豆瓣热榜</a>　·　<strong>〔创作 Skill〕</strong></p>
+<p align="center"><a href="../README.md">商城首页</a>　·　<a href="scenes.md">沉浸式场景</a>　·　<a href="skins.md">皮肤</a>　·　<a href="sites.md">网站库</a>　·　<a href="playlists.md">片单库</a>　·　<a href="charts.md">豆瓣热榜</a>　·　<strong>〔创作 Skill〕</strong>　·　<a href="apis.md">API 包</a></p>
 
 下载并解压所需的创作 Skill 和「统一打包 Skill」，交给你的 AI 使用。也可以直接按使用手册创作。
 

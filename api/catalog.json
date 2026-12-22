@@ -1,0 +1,45 @@
+{
+  "signed": {
+    "format": "lumigarden-api-catalog-v1",
+    "revision": 1,
+    "items": [
+      {
+        "id": "api-video-download",
+        "purpose": "download",
+        "name": "下载 API 包",
+        "description": "免费解析、yt-dlp 工具保底与可选的个人授权接口。",
+        "version": "1.0.0",
+        "size": 2296,
+        "sha256": "170dac54b7c654d594db5979df3f9ec81bf8e6dc9747394f6829ad8f7cd0d2ef",
+        "coverSize": 7306,
+        "coverHash": "a5105e81afca83e141d318c0e582056f3b2a598f592d96db50babb3411f044b4",
+        "published": true
+      },
+      {
+        "id": "api-image-search",
+        "purpose": "image-search",
+        "name": "以图搜图 API 包",
+        "description": "匹配已收录的影视海报和剧照，补充演员及作品线索。可另选全网相似图或动画识别。",
+        "version": "1.0.0",
+        "size": 10482,
+        "sha256": "1d4251c10a21f3e5f26a417e715ead9f0cb9b3d2564a8e8deb4d00c8f7b969d4",
+        "coverSize": 7502,
+        "coverHash": "70b72442101253c75311128e99cb28e2a2f644aae1d1dfde336a8c17363b04a6",
+        "published": true
+      },
+      {
+        "id": "api-text-search",
+        "purpose": "text-search",
+        "name": "文字搜图 API 包",
+        "description": "按演员、片名、剧情、穿着和场景动作寻找图片与影视资料。",
+        "version": "1.0.0",
+        "size": 4305,
+        "sha256": "d0525c62cb48df050b617b4058eba1cfb1d8a12f64f72a9b37774c473bc8b1ba",
+        "coverSize": 7874,
+        "coverHash": "119f9e29e0f8a53c609e2b9f1069eb47821ec860eabd02a0f9431f271e1aa550",
+        "published": true
+      }
+    ]
+  },
+  "signature": "Fbw6ATZRa6B2Ys/IXJ5BSBN5/mLEB59iWwwUlzQMo3qwbhKBOwcZ05qaJawbNFeMQtRmcdjLQBQPTOH/Qn03Ag=="
+}
