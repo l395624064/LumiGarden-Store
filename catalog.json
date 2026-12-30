@@ -1,7 +1,7 @@
 {
   "signed": {
     "format": "lumigarden-store-v3",
-    "revision": 1798525175724,
+    "revision": 1798592427651,
     "deliveryBase": null,
     "items": [
       {
@@ -1128,8 +1128,60 @@
         "coverHash": "0df3c326943a8636c6410f95cea9e193b527be633ec116365174d750c30179cb",
         "coverSize": 63390,
         "updatedAt": "2026-12-29T06:19:35.315Z"
+      },
+      {
+        "id": "lg-original-letterhall",
+        "name": "回信公馆",
+        "packageId": "lumigarden.original.letterhall",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "场景制作"
+          }
+        ],
+        "publisher": "official",
+        "type": "scenes",
+        "model": "studio",
+        "description": "提灯穿过旧宅的回廊。找一台亮着的老电视，听雨落在下一扇窗上。",
+        "version": "1.0.0",
+        "size": 1969362,
+        "sha256": "bc1139ec1f76fc81e85ed7bc916c424ccbd1a17e6a4d90807d4cba002644d7ea",
+        "minAppVersion": "2.0.0-beta.64.9",
+        "published": true,
+        "changelog": "首发 v1.0 · 互动场景与独立观影位",
+        "coverType": "photo",
+        "cover": "covers/scenes/595f458ad645e75ea850817dea2d5f4e52f5f897ef3a21ae074fa66b17246faa.webp",
+        "coverHash": "595f458ad645e75ea850817dea2d5f4e52f5f897ef3a21ae074fa66b17246faa",
+        "coverSize": 28782,
+        "updatedAt": "2026-12-30T01:00:26.132Z"
+      },
+      {
+        "id": "lg-original-tideride",
+        "name": "成天列车",
+        "packageId": "lumigarden.original.tideride",
+        "authors": [
+          {
+            "name": "LumiGarden",
+            "role": "场景制作"
+          }
+        ],
+        "publisher": "official",
+        "type": "scenes",
+        "model": "studio",
+        "description": "坐上驶向夜海的末班车。在潮水和云层之间，沿着轨道追逐远处的巨影。",
+        "version": "1.0.0",
+        "size": 2052948,
+        "sha256": "c496321a7a049d4e825eb5581961a3c51e0f89b812a50080758bf489396cb115",
+        "minAppVersion": "2.0.0-beta.64.9",
+        "published": true,
+        "changelog": "首发 v1.0 · 互动场景与独立观影位",
+        "coverType": "photo",
+        "cover": "covers/scenes/2133ff9257a3c2bd73ab535b93d88fc62355f01126118e1164842a360108ed24.webp",
+        "coverHash": "2133ff9257a3c2bd73ab535b93d88fc62355f01126118e1164842a360108ed24",
+        "coverSize": 36576,
+        "updatedAt": "2026-12-30T01:00:27.124Z"
       }
     ]
   },
-  "signature": "78CiU6yulENexUAvTUE/bAanEVElG5//akhT300UB19xs1G/FlrRNGG3T0CrQ1qE9on5M9TRanCvuwLVjyRNBw=="
+  "signature": "3hVETL/CL73VG8j0JVTuEnHRU8mRpJzNmIe5ftYBOYUTQ/Vf87wrV++CwEcV7qFRoBG7HUdtWz8xBUv33Mx0Bw=="
 }

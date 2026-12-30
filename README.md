@@ -1,6 +1,6 @@
 # LumiGarden · 免费商城
 
-为光影箱庭挑选扩展，或用自己的 AI 创作。当前有 **40 个资源包**（37 个常规扩展，3 个 API 包），点击分类查看封面和下载列表。
+为光影箱庭挑选扩展，或用自己的 AI 创作。当前有 **42 个资源包**（39 个常规扩展，3 个 API 包），点击分类查看封面和下载列表。
 
 <p align="center"><strong>商城首页</strong>　·　<a href="browse/scenes.md">沉浸式场景</a>　·　<a href="browse/skins.md">皮肤</a>　·　<a href="browse/sites.md">网站库</a>　·　<a href="browse/playlists.md">片单库</a>　·　<a href="browse/charts.md">豆瓣热榜</a>　·　<a href="browse/skills.md">创作 Skill</a>　·　<a href="browse/apis.md">API 包</a></p>
 
@@ -14,7 +14,7 @@
 
 | 分类列表 | 资源目录 | 提供的内容 | 数量 |
 |:---|:---|:---|---:|
-| [沉浸式场景](browse/scenes.md) | [`scenes/`](scenes/) | 为观影空间更换环境、屏幕布局和场景贴图。 | 3 |
+| [沉浸式场景](browse/scenes.md) | [`scenes/`](scenes/) | 为观影空间更换环境、屏幕布局和场景贴图。 | 5 |
 | [皮肤](browse/skins.md) | [`skins/`](skins/) | 更换界面底图、配色和窗口边框。 | 2 |
 | [网站库](browse/sites.md) | [`sites/`](sites/) | 导入网站合集，配置搜索入口与播放规则。 | 3 |
 | [片单库](browse/playlists.md) | [`playlists/`](playlists/) | 按主题整理跨站影片和播放顺序。 | 1 |
