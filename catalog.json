@@ -1,8 +1,8 @@
 {
   "signed": {
     "format": "lumigarden-store-v3",
-    "revision": 1798592427651,
-    "deliveryBase": null,
+    "revision": 1798592775141,
+    "deliveryBase": "https://lumigarden.online/store/",
     "items": [
       {
         "id": "lg-original-rain",
@@ -1183,5 +1183,5 @@
       }
     ]
   },
-  "signature": "3hVETL/CL73VG8j0JVTuEnHRU8mRpJzNmIe5ftYBOYUTQ/Vf87wrV++CwEcV7qFRoBG7HUdtWz8xBUv33Mx0Bw=="
+  "signature": "D6sgTZMAERhvUx+LBIIYYvFb9Pd2XMcOQzJJAsCSOeST3lmjz373cKzBlma/8GIi/KJbbm8v5sTij72tIdLrAQ=="
 }
