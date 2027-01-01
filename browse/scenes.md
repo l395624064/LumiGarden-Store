@@ -6,6 +6,11 @@
 
 《回信公馆》和《成天列车》需要 **beta.64.009 或更高版本**及三维组件。安装前请先在「设置 → 版本更新」检查版本。两部作品含突发音效、闪光或高速运动，建议先调低音量。
 
+> **回信公馆 · 遗物　v1.2.0**　[下载独立网页版 ZIP · 3.41 MiB](https://raw.githubusercontent.com/l395624064/LumiGarden-Store/main/standalone/letterhall/LumiGarden-LetterHall-v1.2.0-web.zip)
+>
+> 雨夜重返旧宅。在六间旧室寻找十三封信，听见铃声时，记得先找个藏身处。
+> 解压后用桌面版 Edge 或 Chrome 打开 HTML，需开启硬件加速。网页版独立存档，无需导入软件。下表的 v1.0.0 仍供客户端安装。
+
 | 封面 | 资源 | 简介 | 下载 |
 |:---|:---|:---|:---|
 | <img width="136" src="../covers/scenes/595f458ad645e75ea850817dea2d5f4e52f5f897ef3a21ae074fa66b17246faa.webp" alt="回信公馆"> | **回信公馆**<br><sub>v1.0.0</sub> | 提灯穿过旧宅的回廊。找一台亮着的老电视，听雨落在下一扇窗上。 | [下载 ZIP](https://raw.githubusercontent.com/l395624064/LumiGarden-Store/main/scenes/bc1139ec1f76fc81e85ed7bc916c424ccbd1a17e6a4d90807d4cba002644d7ea.zip)<br><sub>1.88 MiB</sub> |
