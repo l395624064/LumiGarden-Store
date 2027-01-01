@@ -1,7 +1,7 @@
 {
   "signed": {
     "format": "lumigarden-store-v3",
-    "revision": 1798592775141,
+    "revision": 1798766379049,
     "deliveryBase": "https://lumigarden.online/store/",
     "items": [
       {
@@ -1142,18 +1142,18 @@
         "publisher": "official",
         "type": "scenes",
         "model": "studio",
-        "description": "提灯穿过旧宅的回廊。找一台亮着的老电视，听雨落在下一扇窗上。",
-        "version": "1.0.0",
-        "size": 1969362,
-        "sha256": "bc1139ec1f76fc81e85ed7bc916c424ccbd1a17e6a4d90807d4cba002644d7ea",
-        "minAppVersion": "2.0.0-beta.64.9",
+        "description": "雨夜重返旧宅，在六间旧室与二十种异常回廊中寻找十三封信。老电视与画框依然为你放映。",
+        "version": "1.2.0",
+        "size": 3000478,
+        "sha256": "8004ca1158f2b82f7314cebcbb1c420da6d97a7503f89bae1a9b17afe899c40c",
+        "minAppVersion": "2.0.0-beta.64.10",
         "published": true,
-        "changelog": "首发 v1.0 · 互动场景与独立观影位",
+        "changelog": "遗物 · 先安装主程序 beta.64.010 并重启，再更新场景。新版调查独立存档，保留旧版进度。",
         "coverType": "photo",
-        "cover": "covers/scenes/595f458ad645e75ea850817dea2d5f4e52f5f897ef3a21ae074fa66b17246faa.webp",
-        "coverHash": "595f458ad645e75ea850817dea2d5f4e52f5f897ef3a21ae074fa66b17246faa",
-        "coverSize": 28782,
-        "updatedAt": "2026-12-30T01:00:26.132Z"
+        "cover": "covers/scenes/ad33754f34203c505d7fca2ae3452df7787d757018dcd3664e85363b4a8abc9a.webp",
+        "coverHash": "ad33754f34203c505d7fca2ae3452df7787d757018dcd3664e85363b4a8abc9a",
+        "coverSize": 33928,
+        "updatedAt": "2027-01-01T01:19:38.321Z"
       },
       {
         "id": "lg-original-tideride",
@@ -1183,5 +1183,5 @@
       }
     ]
   },
-  "signature": "D6sgTZMAERhvUx+LBIIYYvFb9Pd2XMcOQzJJAsCSOeST3lmjz373cKzBlma/8GIi/KJbbm8v5sTij72tIdLrAQ=="
+  "signature": "ZgJJ7zD7gM4OPqfO8QE1BmK8/OD/yGRA066tcPBJPr7YrpFEgLgIWqN7KNJ2dHhV8121Fogg2x2cnSqehsYDAw=="
 }
